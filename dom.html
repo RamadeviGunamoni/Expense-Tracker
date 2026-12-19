@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .para{
+            background-color: green;
+            color:aqua;
+            font-family: monospace ;
+
+        }
+        .p{
+            background-color: brown;
+            color: aliceblue;
+            font-family: cursive;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM MODELS</h1>
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, deleniti iste tempore,
+    earum dolor deserunt debitis aperiam quisquam nesciunt iure veniam ipsa?
+    Fugiat quia quas necessitatibus at aperiam tenetur sint.</p>
+    <div></div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRgwZY4NW8wstfRO0iHE8yvCPsyb94OH5RAacJgnuvVQ&s=10" alt=""
+    height="300px"><br><br>
+    <button onclick="fun()">click</button>
+<script>
+    function fun(){
+       let y= document.createElement("h2").innerHTML="1++"
+       document.body.append(y)
+
+        //let x=document.getElementsByTagName("p")[0]
+       // x.setAttribute("class","p")
+       // document.body.style.background="lightblue";
+       
+      // document.getElementsByTagName("img")[0].src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHj0r68jZH4eo3fYSF4w2kuacrnLWu69OP644HsnhNkw&s=10"
+       //document.getElementsByTagName("img")[0][0].src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5q5xaq4mREHN2A2BNFff_aXw5TLfNQ5bz2JtEDE4ZH89TSJ0753Pli2A&s=10"
+       
+    }
+
+    
+</script>
+    
+</body>
+</html>

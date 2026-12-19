@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h2>Value: <span id="value">0</span></h2>
+
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+
+    <script>
+        let value = 0;
+
+        function increase() {
+            value = value + 1;
+            document.getElementById("value").innerHTML = value;
+        }
+
+        function decrease() {
+            value = value - 1;
+            document.getElementById("value").innerHTML = value;
+        }
+    </script>
+
+
+</body>
+</html>

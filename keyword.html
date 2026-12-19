@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="class">
+    <h1>TASK</h1>
+    <input type="text " name="" id="task">
+    <button onclick="fun()">add task</button>
+    <br>
+    <ol id="order"></ol>
+    </div>
+    </body>
+    <script>
+        function fun(){
+            let newtask=document.getElementById("task").value
+            let list=document.createElement("li")
+            let order=document.getElementById("order")
+            order.append(list)
+           
+            let deletitem=document.createElement("button")
+            deletitem.innerText="delete"
+
+             list.innerText=newtask
+             list.append(deletitem)
+              
+            deletitem.addEventListener("click",function(){
+                list.remove()
+            })
+        }
+        document.getElementById('class').style.backgroundColor="lightgreen";
+        document.getElementById('class').style.border="5px solid black";
+        document.getElementById('class').style.textAlign="center";
+        document.getElementById('class').style.height="400px"
+        document.getElementById('class').style.width="600px"
+        document.getElementById('class').style.margin="100px"
+        document.getElementById('class').style.borderRadius="60px"
+
+    </script>
+</body>
+</html>

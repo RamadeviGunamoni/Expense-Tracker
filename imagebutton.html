@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500" width="300">
+
+<br><br>
+
+<button onclick="increment()">Increment</button>
+
+<button onclick="decrement()">Decrement</button>
+
+
+<script>
+
+let img = document.getElementsByTagName("img")[0];
+
+let count = 1;
+
+
+function increment()
+{
+    if(count == 1)
+    {
+        img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDj1-cKh0sypdyTdasJ8lQS-ejymuxYpgLQ5HUUG3rnw&s=10"
+        count = 5;
+    }
+
+    else if(count == 2)
+    {
+        img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDj1-cKh0sypdyTdasJ8lQS-ejymuxYpgLQ5HUUG3rnw&s=10"
+        count = 4;
+    }
+
+    else if(count == 3)
+    {
+        img.src = "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500";
+        count = 2;
+    }
+
+    else if(count == 4)
+    {
+        img.src = "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=500";
+        count = 3;
+    }
+
+    else
+    {
+        img.src = "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500";
+        count = 4;
+    }
+}
+
+
+function decrement()
+{
+    if(count == 1)
+    {
+        img.src = "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500";
+        count = 2;
+    }
+
+    else if(count == 2)
+    {
+        img.src = "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=500";
+        count = 3;
+    }
+
+    else if(count == 3)
+    {
+        img.src = "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500";
+        count = 4;
+    }
+
+    else if(count == 4)
+    {
+        img.src = "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=500";
+        count = 5;
+    }
+
+    else
+    {
+        img.src = "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500";
+        count = 1;
+    }
+}
+
+</script>
+    
+</body>
+</html>
